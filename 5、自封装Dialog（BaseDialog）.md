@@ -1,4 +1,3 @@
-## 自封装Dialog（BaseDialog）
 ### 基本用法
 对于需要频繁调用的自定义布局对话框，使用CustomDialog则不太方便，对这种情况可以继承`BaseDialog`，并做如下处理（可参考代码中的[EditDialog](https://github.com/Lindroy/LinDialog/blob/master/app/src/main/java/com/lindroid/lindialogdemo/EditDialog.kt "EditDialog")）：
 
