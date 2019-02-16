@@ -1,2 +1,2 @@
 # [MaterialDialog](https://github.com/Lindroy/LinDialog/wiki/MaterialDialog)
-# CustomDialog
+# [CustomDialog](https://github.com/Lindroy/LinDialog/wiki/CustomDialog)
