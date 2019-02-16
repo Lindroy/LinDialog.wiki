@@ -24,3 +24,17 @@
     }
 ```
 3. 如果自封装Dialog中有监听对象，为防止内存泄露，应在对话框销毁时将其置为null。
+
+### 方法列表
+提供的方法参见下表：
+
+| 方法名称 | 说明  |
+| :------------ | :------------ |
+| setContentView  | 设置自定义的布局（View或Id）  |
+| setTag  | 设置DialogFragment的Tag，默认为“BaseDialog” |
+| setGravity  | 设置对话框中屏幕中的位置  |
+| setCancelOutSide  | 点击对话框外部关闭对话框  |
+| setWidthScale  | 设置宽度与屏幕宽度比例(0~1.0)  |
+| setCancelOutSide  | 点击对话框外部关闭对话框 |
+| setAnimStyle  | 点击对话框外部关闭对话框 |
+| setViewHandler | 处理对话框中的View |
