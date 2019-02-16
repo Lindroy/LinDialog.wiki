@@ -23,6 +23,21 @@ MaterialDialog是一个简单的Material Design风格的提示对话框，外观
                 }
                 .show()
 ```
+按钮的文字和颜色可以在资源文件中覆盖：
+
+文字：
+```xml
+    <string name="hint_dialog_positive_text">确定</string>
+    <string name="hint_dialog_negative_text">取消</string>
+    <string name="hint_dialog_neutral_text">""</string>
+```
+颜色：
+```xml
+    <color name="hint_dialog_positive_text_color">@android:color/holo_blue_dark</color>
+    <color name="hint_dialog_negative_text_color">@android:color/holo_red_light</color>
+    <color name="hint_dialog_neutral_text_color">@android:color/darker_gray</color>
+```
+
 ## 方法列表
 提供的方法参见下表：
 
