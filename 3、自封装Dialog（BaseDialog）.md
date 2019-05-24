@@ -33,8 +33,7 @@
 | setContentView  | 设置自定义的布局（View或Id）  |
 | setTag  | 设置DialogFragment的Tag，默认为“BaseDialog” |
 | setGravity  | 设置对话框中屏幕中的位置  |
-| setCancelOutSide  | 点击对话框外部关闭对话框  |
+| setCancelOutside  | 点击对话框外部关闭对话框  |
 | setWidthScale  | 设置宽度与屏幕宽度比例(0~1.0)  |
-| setCancelOutSide  | 点击对话框外部关闭对话框 |
-| setAnimStyle  | 点击对话框外部关闭对话框 |
+| setAnimStyle  | 设置动画样式 |
 | setViewHandler | 处理对话框中的View |
